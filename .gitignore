@@ -1,0 +1,62 @@
+# Dataset directories (large files, should be downloaded separately)
+train/
+test/
+
+# Kaggle credentials
+kaggle.json
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Virtual environment
+venv/
+env/
+.venv/
+.env/
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Model weights and checkpoints (can be large)
+*.h5
+*.hdf5
+*.ckpt
+*.ckpt.*
+saved_model/
+checkpoints/
+
+# Logs
+logs/
+*.log
+tensorboard_logs/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Zip files (dataset downloads)
+*.zip
+
+# Test images (user-specific)
+dog.jpeg
+cat.jpeg
+test_image.*
